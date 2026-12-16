@@ -77,4 +77,4 @@ Se recomienda pilotear con condiciones, considerando inicialmente una capacidad 
 
 ## Uso de inteligencia artificial
 
-Se utilizo ChatGPT como herramienta de apoyo durante la estructuracion, desarrollo, revision, interpretacion y documentacion del proyecto.
+Se utilizo ChatGPT como herramienta de apoyo para orientar la estructuracion de los analisis, elaborar y revisar codigo y resolver errores de ejecucion. Asimismo, se utilizo para mejorar la redaccion de las interpretaciones y los documentos, el formato de las tablas mediante Pandas y la representacion de las formulas matematicas mediante LaTeX.
