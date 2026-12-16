@@ -1,24 +1,80 @@
 # Proyecto Final Integrador
 
-**Materia:** Topicos Selectos en TIC, Analitica de Datos
+Universidad Privada Boliviana
 
-**Estudiante:** Isabel Rios
+Topicos Selectos en TIC, Analitica de Datos
 
-**Universidad:** Universidad Privada Boliviana
+Gestion 2026
 
-**Modalidad:** Individual
+## Autora
+
+Isabel Rios
+
+Ingenieria de Sistemas
+
+Modalidad individual
 
 ## Descripcion
 
-El presente proyecto tiene como finalidad integrar los resultados obtenidos en los trabajos anteriores sobre AdventureWorksDW, con el objetivo de evaluar la viabilidad de una campaña dirigida a clientes de bicicletas. Para ello se consideraran distintos escenarios de priorizacion, capacidad de contacto y beneficio economico, ademas del diseño de un piloto que permita evaluar el efecto de la campaña.
+El proyecto tiene como finalidad evaluar la conveniencia de implementar una campaña comercial dirigida a clientes de Adventure Works, reutilizando los resultados de los trabajos integradores anteriores.
 
-## Fuente de datos
+Para ello se desarrollan analisis de priorizacion, escenarios economicos y un diseño experimental que permiten formular una recomendacion gerencial fundamentada.
 
-Se utilizara el archivo clientes_adventureworks.csv, correspondiente a los datos utilizados en los trabajos integradores anteriores.
+## Contenido
+
+- A. Antecedentes.
+- B. Priorizacion.
+- C. Escenarios economicos.
+- D. Piloto A/B.
+- E. Comunicacion gerencial.
+- F. Reproducibilidad y etica.
+
+## Estructura del proyecto
+
+- Proyecto_Final.ipynb, notebook principal.
+- datos, archivos de entrada y consulta de extraccion.
+- resultados, tablas y graficos generados.
+- documentos, resumen ejecutivo y ficha individual.
+- requirements.txt, dependencias del proyecto.
+
+## Instalacion
+
+Crear un entorno virtual.
+
+```powershell
+python -m venv .venv
+```
+
+Activar el entorno virtual.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Instalar las dependencias.
+
+```powershell
+python -m pip install -r requirements.txt
+```
 
 ## Ejecucion
 
-1. Crear un entorno virtual de Python.
-2. Instalar las dependencias del archivo requirements.txt.
-3. Colocar el archivo de datos en la carpeta datos.
-4. Ejecutar el notebook Proyecto_Final.ipynb.
+Colocar el archivo clientes_adventureworks.csv en la carpeta datos.
+
+El archivo puntuaciones_prueba.csv se encuentra disponible en el repositorio.
+
+Abrir Proyecto_Final.ipynb en Visual Studio Code o Jupyter Notebook, seleccionar el entorno virtual y ejecutar todas las celdas en orden.
+
+## Fuente de datos
+
+Los datos provienen de la vista dbo.vTargetMail de AdventureWorksDW2025, utilizando la misma cohorte de los trabajos integradores anteriores.
+
+Por motivos de privacidad, el archivo original de clientes no se incluye en el repositorio.
+
+## Recomendacion
+
+Se recomienda pilotear con condiciones, considerando inicialmente una capacidad del 20 por ciento y validando la respuesta incremental mediante un experimento A/B antes de implementar la campaña a mayor escala.
+
+## Uso de inteligencia artificial
+
+Se utilizo ChatGPT como herramienta de apoyo durante la estructuracion, desarrollo, revision, interpretacion y documentacion del proyecto.
