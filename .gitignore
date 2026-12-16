@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Entorno virtual
+.venv/
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Datos originales
+datos/*.csv
+
+# Credenciales
+.env
